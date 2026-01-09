@@ -1,0 +1,83 @@
+--- HEADERS DETECTED ---
+
+SHEET: 'Produk List'
+COLS: ['Product', 'SKU', 'Size', 'Color', 'target_waktu_menit']
+  0: Product
+  1: SKU
+  2: Size
+  3: Color
+  4: target_waktu_menit
+--------------------
+
+SHEET: 'Biaya'
+COLS: ['Tanggal', 'Produk', 'Qty Produksi', 'Biaya Gaji', 'Banyak Orang', 'Biaya Lain', 'Total Biaya', 'Jenis Biaya Lain', 'SKU', 'Time', 'Produktivitas', 'Biaya Bahan Baku', 'Biaya Overhead']
+  0: Tanggal
+  1: Produk
+  2: Qty Produksi
+  3: Biaya Gaji
+  4: Banyak Orang
+  5: Biaya Lain
+  6: Total Biaya
+  7: Jenis Biaya Lain
+  8: SKU
+  9: Time
+  10: Produktivitas
+  11: Biaya Bahan Baku
+  12: Biaya Overhead
+--------------------
+
+SHEET: 'Quality'
+COLS: ['Date', 'Product Name', 'Qty Inspected', 'Qty Defect', 'Qty OK', 'Notes', 'SKU', 'Time']
+  0: Date
+  1: Product Name
+  2: Qty Inspected
+  3: Qty Defect
+  4: Qty OK
+  5: Notes
+  6: SKU
+  7: Time
+--------------------
+
+SHEET: 'Produktivitas Penjahit'
+COLS: ['Nama Penjahit', 'Tanggal', 'Nama Produk', 'Jumlah Dihasilkan', 'Total Output Harian', 'Penjahit Paling Cepat', 'Penjahit Paling Lambat', 'Prediksi Penjahit untuk 100pcs', 'SKU Key']
+  0: Nama Penjahit
+  1: Tanggal
+  2: Nama Produk
+  3: Jumlah Dihasilkan
+  4: Total Output Harian
+  5: Penjahit Paling Cepat
+  6: Penjahit Paling Lambat
+  7: Prediksi Penjahit untuk 100pcs
+  8: SKU Key
+--------------------
+
+SHEET: 'Leadtime atau Waktu PO (OUTFIT)'
+COLS: ['PO ID', 'Produk', 'Tanggal Masuk', 'Tanggal Selesai', 'Leadtime (Hari)', 'Status', 'Qty', 'SKU']
+  0: PO ID
+  1: Produk
+  2: Tanggal Masuk
+  3: Tanggal Selesai
+  4: Leadtime (Hari)
+  5: Status
+  6: Qty
+  7: SKU
+--------------------
+
+SHEET: 'Pengiriman Barang'
+COLS: ['Nomor Surat Jalan', 'Tanggal Pengiriman', 'Pengirim', 'Penerima', 'Tujuan Pengiriman', 'Nama Produk', 'Jumlah Barang', 'Satuan', 'Berat', 'Kendaraan', 'Nama Pengemudi', 'Status Pengiriman', 'SKU Produk', 'Waktu Keberangkatan', 'Waktu Tiba']
+  0: Nomor Surat Jalan
+  1: Tanggal Pengiriman
+  2: Pengirim
+  3: Penerima
+  4: Tujuan Pengiriman
+  5: Nama Produk
+  6: Jumlah Barang
+  7: Satuan
+  8: Berat
+  9: Kendaraan
+  10: Nama Pengemudi
+  11: Status Pengiriman
+  12: SKU Produk
+  13: Waktu Keberangkatan
+  14: Waktu Tiba
+--------------------

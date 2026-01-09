@@ -1,0 +1,17 @@
+Title,Description,Priority
+[DB] Setup Dimension Tables,"Create tables: Dim_Produk, Dim_Penjahit, Dim_Kategori_Biaya, Dim_Waktu based on the Data Structure Plan.",High
+[DB] Setup Fact Tables,"Create tables: Fact_Produksi, Fact_LeadTime, Fact_Quality, Fact_Biaya, Fact_Pengiriman, Fact_Prediksi_SDM.",High
+[ETL] Load Master Data,"Script to import product masters from Master_Produk_Refined_v2.xlsx and Master_Warna.xlsx.",High
+[ETL] Load Production Data,"Script to parse 'Produktivitas Penjahit' and populate Fact_Produksi.",Medium
+[ETL] Load Quality Data,"Script to parse 'Quality' sheet and populate Fact_Quality.",Medium
+[ETL] Load Cost Data,"Script to parse 'Biaya' sheet and populate Fact_Biaya with Labor, Material, Overhead components.",Medium
+[BE] API - Production KPI,"Endpoint for Total Output (KPI 1) and Productivity stats (KPI 2, 8).",Medium
+[BE] API - Lead Time KPI,"Endpoint for Completion Time (KPI 3) and Delay analysis (KPI 9).",Medium
+[BE] API - Quality KPI,"Endpoint for Defect Rate and Rework counts (KPI 4).",Medium
+[BE] API - Cost KPI,"Endpoint for Cost Breakdown per Product/Category (KPI 5).",Medium
+[BE] API - Prediction KPI,"Endpoint for Labor Needs Prediction (KPI 6).",Low
+[FE] Dashboard Layout,"Implement main layout with Sidebar and KPI Grid.",Medium
+[FE] Chart - Production Trend,"Line chart for Daily/Weekly output.",Medium
+[FE] Chart - Tailor Performance,"Bar chart for Top/Bottom tailors.",Medium
+[FE] Chart - Cost Breakdown,"Pie/Bar chart for Cost Components (Labor, Material, Overhead).",Medium
+[FE] Widget - Quality Stats,"Summary cards for Defect Rate and Total produced.",Medium
